@@ -200,7 +200,7 @@ The "extreme tail" and "chunking has a structural problem" observations survive 
   author = {Yang, Zengjun},
   year   = {2026},
   note   = {Empirical load characterization, 87,253 requests / 13.2B input tokens},
-  url    = {https://github.com/Yang10f/long-context-agent-load-profile}
+  url    = {https://github.com/Yang10f/scientific-agent-reliability}
 }
 ```
 
