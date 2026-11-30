@@ -1,6 +1,6 @@
-# Long-Context Agent Load Profile
+# Long-Context Agent Load Profile in Biomedical Data Workflows
 
-**What 13.2 billion tokens of real agent traffic taught me about context length, chunking, and failure attribution.**
+**What 13.2 billion tokens of real agent traffic taught me about context length, chunking, and failure attribution in biomedical research pipelines.**
 
 [![Data](https://img.shields.io/badge/requests-87%2C253-blue)]()
 [![Tokens](https://img.shields.io/badge/input_tokens-13.2B-blue)]()
