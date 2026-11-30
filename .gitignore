@@ -1,0 +1,24 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# Local data — never commit raw sessions or gateway databases
+*.db
+*.sqlite
+*.sqlite3
+sessions/
+*.jsonl
+*.jsonl.zst
+*.jsonl.zstd
+*.zst
+
+# Keep the published aggregate
+!data/summary.json
+
+# OS / editor
+.DS_Store
+.idea/
+.vscode/
+*.swp
