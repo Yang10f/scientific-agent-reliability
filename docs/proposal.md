@@ -110,12 +110,14 @@ Each session records the task description, the full tool-call sequence, file sna
 
 | Phase | Runs | Tokens/run | Input total |
 |---|---|---|---|
-| Attribution (W) | 1,000 × 2 passes | ~200 k | 400 M |
-| Compression (C-r) | 5 × 4 × 200 = 4,000 | ~150 k | 600 M |
-| Transfer | 3 models × 500 | ~100 k | 150 M |
-| **Protocol total** | | | **~1.15 B** |
+| Attribution (W) | 1,000 × 3 angles | ~730 k | 2.2 B |
+| Compression (C-r) | 5 × 4 × 200 = 4,000 | ~300 k | 1.2 B |
+| Transfer | 3 models × 500 | ~730 k | 1.1 B |
+| **Protocol total** | | | **~4.5 B** |
 
-With 30% headroom for retries and corpus expansion: **~1.5 B input tokens**.
+With 30% headroom for retries and corpus expansion: **~5.8 B input tokens**.
+
+**Why per-run input is ~730 k, not a fixed 200 k.** Whole-trajectory attribution feeds the trajectory itself, so the per-run input equals the trajectory length. The existing 850 trajectories total 620 M tokens; expanding to 1,000 gives ~730 M, i.e. **~730 k per trajectory on average** — a mean that already absorbs the single 17.0 M-token outlier.
 
 ---
 
@@ -165,7 +167,7 @@ The program asks for research in the natural sciences, engineering, and related 
 - **The method is engineering** — measurement, controlled ablation, reproducible artifacts.
 - **The output is infrastructure** — an open benchmark that any lab running agents on scientific data can use to decide how much context compression it can afford.
 
-The resource requirement is not open-ended: ~1.5 B input tokens over twelve months is **~3% of my current gateway load**, and the binding constraint is per-request window size, not total volume.
+The resource requirement is not open-ended: ~5.8 B input tokens over twelve months is **~27 days of my current gateway load** (2.1 B/day, measured over 63 days), and the binding constraint is per-request window size, not total volume.
 
 ---
 
