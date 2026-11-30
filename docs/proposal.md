@@ -1,4 +1,4 @@
-# Research Proposal — Agent Reliability in Scientific Workflows
+# Research Proposal — Agent Reliability in Biomedical Data Workflows
 
 **Characterizing failure modes of long-horizon LLM agents in biological and pharmaceutical data workflows**
 
