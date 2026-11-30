@@ -1,0 +1,211 @@
+{
+  "meta": {
+    "description": "Aggregated load statistics from a self-hosted OpenAI-compatible model gateway serving an agent system. Raw prompts and session contents are excluded.",
+    "generated_at": "2026-11-30",
+    "period": {
+      "start": "2026-09-28",
+      "end": "2026-11-30",
+      "days": 63
+    },
+    "license": "CC-BY-4.0"
+  },
+  "totals": {
+    "requests": 87253,
+    "input_tokens": 13249905238,
+    "output_tokens": 79361084,
+    "cache_hit_tokens": 3325021843,
+    "cache_miss_tokens": 109471889,
+    "input_output_ratio": 166.96,
+    "daily_mean_input_tokens": 210315956,
+    "peak_day": {
+      "date": "2026-11-20",
+      "input_tokens": 211597669,
+      "requests": 1068
+    }
+  },
+  "monthly": [
+    {
+      "month": "2026-09",
+      "requests": 4358,
+      "input_tokens": 537000000,
+      "output_tokens": 6710000
+    },
+    {
+      "month": "2026-10",
+      "requests": 58548,
+      "input_tokens": 9046000000,
+      "output_tokens": 53780000
+    },
+    {
+      "month": "2026-11",
+      "requests": 24347,
+      "input_tokens": 3667000000,
+      "output_tokens": 18860000
+    }
+  ],
+  "models": [
+    {
+      "name": "global:deepseek-v4.1-flash",
+      "requests": 51311,
+      "input_tokens": 8360838681,
+      "output_tokens": 50199955
+    },
+    {
+      "name": "cn:deepseek-v4.1-flash",
+      "requests": 16950,
+      "input_tokens": 3052027116,
+      "output_tokens": 20876629
+    },
+    {
+      "name": "GLM-5.3-Flash",
+      "requests": 8579,
+      "input_tokens": 814435245,
+      "output_tokens": 3230872
+    },
+    {
+      "name": "deepseek-v4.1-flash",
+      "requests": 3719,
+      "input_tokens": 633764910,
+      "output_tokens": 2471143
+    },
+    {
+      "name": "cn:glm-5.3-flash",
+      "requests": 718,
+      "input_tokens": 118300971,
+      "output_tokens": 572819
+    },
+    {
+      "name": "GLM-5.3",
+      "requests": 686,
+      "input_tokens": 113012348,
+      "output_tokens": 212639
+    },
+    {
+      "name": "gfmodel",
+      "requests": 220,
+      "input_tokens": 41552763,
+      "output_tokens": 98942
+    },
+    {
+      "name": "cn:kimi-k3.1-pro",
+      "requests": 1253,
+      "input_tokens": 35179396,
+      "output_tokens": 500574
+    }
+  ],
+  "latency_7d": [
+    {
+      "model": "global:deepseek-v4.1-flash",
+      "requests": 1719,
+      "ttft_mean_ms": 2593,
+      "ttft_best_ms": 675,
+      "total_mean_ms": 7104,
+      "throughput_tok_s": 116.8
+    },
+    {
+      "model": "deepseek-v4.1-flash",
+      "requests": 201,
+      "ttft_mean_ms": 4017,
+      "ttft_best_ms": 1021,
+      "total_mean_ms": 11488,
+      "throughput_tok_s": 98.9
+    },
+    {
+      "model": "cn:deepseek-v4.1-flash",
+      "requests": 409,
+      "ttft_mean_ms": 3689,
+      "ttft_best_ms": 1493,
+      "total_mean_ms": 19839,
+      "throughput_tok_s": 82.7
+    },
+    {
+      "model": "GLM-5.3-Flash",
+      "requests": 111,
+      "ttft_mean_ms": 4021,
+      "ttft_best_ms": 1384,
+      "total_mean_ms": 7216,
+      "throughput_tok_s": 44.0
+    },
+    {
+      "model": "cn:kimi-k3.1-pro",
+      "requests": 144,
+      "ttft_mean_ms": 5366,
+      "ttft_best_ms": 2425,
+      "total_mean_ms": 15451,
+      "throughput_tok_s": 28.9
+    }
+  ],
+  "trajectories": {
+    "sessions": 850,
+    "compressed_bytes": 210689817,
+    "raw_bytes": 649606778,
+    "largest_raw_bytes": 57709760,
+    "largest_tokens_estimate": 16973459,
+    "bytes_per_token_assumed": 3.4,
+    "size_distribution": [
+      {
+        "bucket": ">10MB",
+        "sessions": 14,
+        "share": 0.0165
+      },
+      {
+        "bucket": "1-10MB",
+        "sessions": 57,
+        "share": 0.0671
+      },
+      {
+        "bucket": "100KB-1MB",
+        "sessions": 715,
+        "share": 0.8412
+      },
+      {
+        "bucket": "<100KB",
+        "sessions": 64,
+        "share": 0.0753
+      }
+    ],
+    "window_coverage": [
+      {
+        "window": "8k",
+        "window_tokens": 8192,
+        "sessions_that_fit": 16,
+        "share_that_fit": 0.0188,
+        "largest_coverage_pct": 0.048
+      },
+      {
+        "window": "128k",
+        "window_tokens": 131072,
+        "sessions_that_fit": 767,
+        "share_that_fit": 0.9024,
+        "largest_coverage_pct": 0.772
+      },
+      {
+        "window": "1M",
+        "window_tokens": 1048576,
+        "sessions_that_fit": 819,
+        "share_that_fit": 0.9635,
+        "largest_coverage_pct": 6.178
+      }
+    ],
+    "top3_largest": [
+      {
+        "raw_bytes": 57709760,
+        "tokens_estimate": 16973459
+      },
+      {
+        "raw_bytes": 34302875,
+        "tokens_estimate": 10089081
+      },
+      {
+        "raw_bytes": 27490567,
+        "tokens_estimate": 8085461
+      }
+    ]
+  },
+  "notes": [
+    "Token counts are provider-reported usage fields.",
+    "Cache hit/miss follows provider cache semantics; not all providers report it.",
+    "Trajectory token estimates assume ~3.4 bytes/token for JSONL content.",
+    "No prompt text, file contents, or user identifiers are included in this file."
+  ]
+}
