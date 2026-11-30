@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="820" height="360" viewBox="0 0 820 360" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Helvetica,Arial,sans-serif">
+<rect width="820" height="360" fill="#ffffff"/>
+<text x="32" y="34" font-size="17" font-weight="600" fill="#111827">Session size distribution</text>
+<text x="32" y="56" font-size="12.5" fill="#6b7280">850 agent sessions · decompressed sizes · ~3.4 bytes per token</text>
+<text x="174" y="104.0" font-size="12.5" fill="#374151" text-anchor="end">&lt; 100 KB</text>
+<rect x="190" y="78" width="45.5" height="44" rx="3" fill="#93c5fd"/>
+<text x="247.48156956004757" y="104.0" font-size="12.5" font-weight="600" fill="#111827">7.5%</text>
+<text x="297.48156956004755" y="104.0" font-size="11.5" fill="#6b7280">(64)</text>
+<text x="788" y="104.0" font-size="11" fill="#9ca3af" text-anchor="end">&lt; 29k tok</text>
+<text x="174" y="168.0" font-size="12.5" fill="#374151" text-anchor="end">100 KB – 1 MB</text>
+<rect x="190" y="142" width="510.0" height="44" rx="3" fill="#2563eb"/>
+<text x="712.0" y="168.0" font-size="12.5" font-weight="600" fill="#111827">84.1%</text>
+<text x="762.0" y="168.0" font-size="11.5" fill="#6b7280">(715)</text>
+<text x="788" y="168.0" font-size="11" fill="#9ca3af" text-anchor="end">29k – 300k tok</text>
+<text x="174" y="232.0" font-size="12.5" fill="#374151" text-anchor="end">1 MB – 10 MB</text>
+<rect x="190" y="206" width="40.6" height="44" rx="3" fill="#60a5fa"/>
+<text x="242.63020214030917" y="232.0" font-size="12.5" font-weight="600" fill="#111827">6.7%</text>
+<text x="292.63020214030917" y="232.0" font-size="11.5" fill="#6b7280">(57)</text>
+<text x="788" y="232.0" font-size="11" fill="#9ca3af" text-anchor="end">300k – 3M tok</text>
+<text x="174" y="296.0" font-size="12.5" fill="#374151" text-anchor="end">&gt; 10 MB</text>
+<rect x="190" y="270" width="9.7" height="44" rx="3" fill="#1e40af"/>
+<text x="211.70273483947682" y="296.0" font-size="12.5" font-weight="600" fill="#111827">1.6%</text>
+<text x="261.7027348394768" y="296.0" font-size="11.5" fill="#6b7280">(14)</text>
+<text x="788" y="296.0" font-size="11" fill="#9ca3af" text-anchor="end">&gt; 3M tok</text>
+<line x1="32" y1="340" x2="788" y2="340" stroke="#e5e7eb"/>
+<text x="32" y="366" font-size="12" fill="#dc2626" font-weight="600">Largest single trajectory: 55.0 MB ≈ 17.0M tokens</text>
+<text x="32" y="386" font-size="11.5" fill="#6b7280">= 129.6× a 128k window · 16.2× a 1M window · 90.2% of sessions fit whole in 128k, 96.4% in 1M</text>
+</svg>
