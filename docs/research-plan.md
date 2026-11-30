@@ -86,12 +86,14 @@ For trajectories exceeding the available window, condition **W** is run on the l
 | Phase | Runs | Tokens/run | Total input |
 |---|---|---|---|
 | Pilot (done) | 850 sessions logged | — | 13.2 B (observational) |
-| Phase 2: attribution | 1,000 × 2 passes | ~200 k | 400 M |
-| Phase 3: compression | 5 ratios × 4 classes × 200 = 4,000 | ~150 k | 600 M |
-| Phase 4: transfer | 3 models × 500 | ~100 k | 150 M |
-| **Total protocol** | | | **~1.15 B** |
+| Phase 2: attribution | 1,000 × 3 angles | ~730 k | 2.2 B |
+| Phase 3: compression | 5 ratios × 4 classes × 200 = 4,000 | ~300 k | 1.2 B |
+| Phase 4: transfer | 3 models × 500 | ~730 k | 1.1 B |
+| **Total protocol** | | | **~4.5 B** |
 
-With 30% retry/expansion headroom: **~1.5 B input tokens**.
+With 30% retry/expansion headroom: **~5.8 B input tokens**.
+
+Per-run input for attribution is ~730 k, not a fixed 200 k: whole-trajectory attribution feeds the trajectory itself, so input equals trajectory length. 850 existing trajectories total 620 M tokens; 1,000 gives ~730 M, i.e. ~730 k each on average.
 
 ---
 
@@ -141,9 +143,9 @@ With 30% retry/expansion headroom: **~1.5 B input tokens**.
 
 ## Resource requirements
 
-The protocol requires ~1.5 B input tokens over 12 months.
+The protocol requires ~5.8 B input tokens over 12 months.
 
-For context: my current gateway load is ~210 M input tokens/day; if 60% of that were routed to a long-window model, annual demand would be ~46 B tokens. The benchmark protocol is therefore **~3% of my current usage** — it is a focused experiment, not a scale-up of existing traffic.
+For context: my current gateway load is ~210 M input tokens/day, measured over 63 days (13.25 B total). **5.8 B is roughly 27 days of that load** — it continues existing traffic at a scale I already run, rather than projecting a new one.
 
 The binding constraint is not total volume but **per-request window size**: the attribution task needs a single call over 10⁶–10⁷ tokens, which is unavailable in most models regardless of budget.
 
