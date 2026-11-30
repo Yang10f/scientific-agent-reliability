@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="820" height="250" viewBox="0 0 820 250" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Helvetica,Arial,sans-serif">
+<rect width="820" height="250" fill="#ffffff"/>
+<text x="32" y="34" font-size="17" font-weight="600" fill="#111827">Sessions that fit whole in a context window</text>
+<text x="32" y="56" font-size="12.5" fill="#6b7280">share of 850 sessions fully contained without chunking</text>
+<text x="76" y="112.0" font-size="13" fill="#374151" text-anchor="end" font-weight="500">8k</text>
+<rect x="90" y="90" width="620" height="34" rx="3" fill="#f1f5f9"/>
+<rect x="90" y="90" width="11.8" height="34" rx="3" fill="#cbd5e1"/>
+<text x="111.78" y="112.0" font-size="13" font-weight="600" fill="#111827">1.9%</text>
+<text x="76" y="168.0" font-size="13" fill="#374151" text-anchor="end" font-weight="500">128k</text>
+<rect x="90" y="146" width="620" height="34" rx="3" fill="#f1f5f9"/>
+<rect x="90" y="146" width="559.2" height="34" rx="3" fill="#2563eb"/>
+<text x="659.24" y="168.0" font-size="13" font-weight="600" fill="#111827">90.2%</text>
+<text x="76" y="224.0" font-size="13" fill="#374151" text-anchor="end" font-weight="500">1M</text>
+<rect x="90" y="202" width="620" height="34" rx="3" fill="#f1f5f9"/>
+<rect x="90" y="202" width="597.7" height="34" rx="3" fill="#1e40af"/>
+<text x="697.68" y="224.0" font-size="13" font-weight="600" fill="#111827">96.4%</text>
+<text x="32" y="272" font-size="11.5" fill="#6b7280">At 8k, 98.1% of real agent sessions cannot be held whole. At 1M, 3.6% still cannot.</text>
+</svg>
