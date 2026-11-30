@@ -15,7 +15,7 @@ Two gaps follow:
 1. **No benchmark covers the tail.** Tasks long enough to require whole-trajectory reasoning (10⁶–10⁷ tokens) are absent from current suites.
 2. **Compression is unmeasured.** Systems compress silently and report success rates that cannot be attributed — if compression caused the failure, the number is uninterpretable.
 
-This benchmark addresses both by making trajectory length and compression ratio **explicit experimental variables**.
+This benchmark addresses both by making trajectory length and compression ratio **explicit experimental variables**, in the specific setting where the corpus was collected: scientific data workflows.
 
 ---
 
@@ -57,10 +57,12 @@ Four classes, chosen to span different causal-chain structures:
 
 | Class | Description | Why it stresses long context |
 |---|---|---|
-| **CE** | Single-file code editing with tests | Constraint drift across many edit-test cycles |
-| **MF** | Multi-file refactoring | Cross-file invariants that must survive edits |
-| **RT** | Retrieval over a large corpus | Evidence scattered far apart in the context |
-| **MR** | Multi-step reasoning / planning | Early assumptions that later steps depend on |
+| **LS** | Literature synthesis: cross-paper claim attribution over 50+ papers | A claim's provenance sits far from where it is used |
+| **TB** | Tabular processing: multi-file instrument data → analysis table | Silent row loss; join-key drift across files |
+| **SC** | Script iteration: generate, run, debug an analysis script | Constraint drift across many edit-run cycles |
+| **MP** | Multi-step planning: analysis plan with dependencies | Early assumptions that later steps depend on |
+
+These four classes come from the workflows in which the corpus was actually collected (biological and pharmaceutical data processing), not from a generic agent-task taxonomy. See [`proposal.md`](proposal.md) §6.
 
 ### Corpus
 
