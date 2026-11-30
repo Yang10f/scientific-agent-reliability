@@ -21,6 +21,8 @@ I logged every model request from a self-hosted agent system for 63 days. Three 
 
 This repository contains the measured load profile, the analysis scripts, and the research plan that follows from it.
 
+> **Research direction.** This is an empirical study of **agent reliability in scientific workflows** — biological and pharmaceutical data processing, where agents are already in daily use and where a silent error in step 12 surfaces as an implausible result in step 90. The load profile below is the measurement baseline; the benchmark it motivates is [LongHorizon-AgentBench](docs/research-plan.md), and the full proposal is in [`docs/proposal.md`](docs/proposal.md).
+
 ---
 
 ## Why this exists
@@ -141,6 +143,7 @@ These three constraints define [LongHorizon-AgentBench](docs/research-plan.md), 
 .
 ├── README.md                  # this file
 ├── docs/
+│   ├── proposal.md            # research proposal (scientific-workflow framing)
 │   ├── methodology.md         # how the data was collected and analyzed
 │   └── research-plan.md       # LongHorizon-AgentBench design
 ├── data/
